@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms amalgam_reentrancy_blocked
+#print axioms amalgam_underpaid_rejected
+#print axioms amalgam_zero_owner_rejected
+#print axioms amalgam_mint_preserves_cap
+#print axioms amalgam_mint_conserves_supply_diff
+end LeanVerify
